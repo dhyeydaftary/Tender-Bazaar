@@ -22,8 +22,8 @@
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
     "prisma": "^5.22.0",
-    "tsx": "^4.23.15",
-    "turbo": "^2.11.10",
+    "tsx": "^4.23.16",
+    "turbo": "^2.11.17",
     "typescript": "^5.9.3"
   },
   "dependencies": {
